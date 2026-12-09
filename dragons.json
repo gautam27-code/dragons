@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Balerion",
+    "description": "The Black Dread",
+    "riders": "Aegon I, Maegor I, Aerea, Viserys I",
+    "color": "#25272a",
+    "relativeScale": 1,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Vhagar",
+    "description": "Bronze-green scales, weathered wings",
+    "riders": "Visenya, Baelon, Laena, Aemond",
+    "color": "#606344",
+    "relativeScale": 0.92,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Meraxes",
+    "description": "Silver scales and golden eyes",
+    "riders": "Rhaenys the Conqueror",
+    "color": "#bcc1b3",
+    "relativeScale": 0.8,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Vermithor",
+    "description": "The Bronze Fury",
+    "riders": "Jaehaerys I, Hugh Hammer",
+    "color": "#896446",
+    "relativeScale": 0.77,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "The Cannibal",
+    "description": "Black scales and green eyes",
+    "riders": "Never ridden",
+    "color": "#242b22",
+    "relativeScale": 0.7,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Terrax",
+    "description": "Valyrian explorer’s mount",
+    "riders": "Jaenara Belaerys",
+    "color": "#896951",
+    "relativeScale": 0.64,
+    "section": 0,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Caraxes",
+    "description": "The Blood Wyrm",
+    "riders": "Aemon, Daemon",
+    "color": "#973a32",
+    "relativeScale": 0.64,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Meleys",
+    "description": "The Red Queen",
+    "riders": "Alyssa, Rhaenys",
+    "color": "#ad493c",
+    "relativeScale": 0.61,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Silverwing",
+    "description": "Silver scales",
+    "riders": "Alysanne, Ulf White",
+    "color": "#aebfb8",
+    "relativeScale": 0.67,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Dreamfyre",
+    "description": "Pale blue and silver",
+    "riders": "Rhaena, Helaena",
+    "color": "#97b4c5",
+    "relativeScale": 0.67,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Sheepstealer",
+    "description": "Mud-brown wild dragon",
+    "riders": "Nettles (book)",
+    "color": "#77604c",
+    "relativeScale": 0.57,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Syrax",
+    "description": "Golden scales",
+    "riders": "Rhaenyra",
+    "color": "#ba984a",
+    "relativeScale": 0.57,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Sunfyre",
+    "description": "Sunfyre the Golden",
+    "riders": "Aegon II",
+    "color": "#dcad50",
+    "relativeScale": 0.54,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Seasmoke",
+    "description": "Pale silver-grey scales",
+    "riders": "Laenor, Addam",
+    "color": "#9daeb0",
+    "relativeScale": 0.52,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Quicksilver",
+    "description": "Pale silver scales",
+    "riders": "Aenys I, Aegon the Uncrowned",
+    "color": "#b6bbba",
+    "relativeScale": 0.52,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Grey Ghost",
+    "description": "A shy wild dragon",
+    "riders": "Never ridden",
+    "color": "#c5c5b8",
+    "relativeScale": 0.48,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Tessarion",
+    "description": "The Blue Queen",
+    "riders": "Daeron",
+    "color": "#365f92",
+    "relativeScale": 0.48,
+    "section": 1,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Drogon",
+    "description": "Black scales and red membranes",
+    "riders": "Daenerys",
+    "color": "#302826",
+    "relativeScale": 0.68,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Rhaegal",
+    "description": "Green and bronze",
+    "riders": "Jon Snow (television)",
+    "color": "#547651",
+    "relativeScale": 0.58,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Viserion",
+    "description": "Cream and gold",
+    "riders": "Night King (television, after resurrection)",
+    "color": "#d9cdae",
+    "relativeScale": 0.55,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Vermax",
+    "description": "Green and orange in the adaptation",
+    "riders": "Jacaerys",
+    "color": "#728a51",
+    "relativeScale": 0.36,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Moondancer",
+    "description": "Pale green and pearl",
+    "riders": "Baela",
+    "color": "#9eb998",
+    "relativeScale": 0.34,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Arrax",
+    "description": "Pearlescent scales",
+    "riders": "Lucerys",
+    "color": "#ddd5bb",
+    "relativeScale": 0.32,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Tyraxes",
+    "description": "Young dragon of the Dance",
+    "riders": "Joffrey",
+    "color": "#8d745e",
+    "relativeScale": 0.3,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Morning",
+    "description": "Pink scales and black horns",
+    "riders": "Rhaena of Pentos",
+    "color": "#cb9a9a",
+    "relativeScale": 0.26,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Stormcloud",
+    "description": "Young dragon of Dragonstone",
+    "riders": "Aegon III",
+    "color": "#737c8b",
+    "relativeScale": 0.25,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Morghul",
+    "description": "Dragon of the royal nursery",
+    "riders": "Bonded to Jaehaera; no recorded rider",
+    "color": "#625854",
+    "relativeScale": 0.22,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "Shrykos",
+    "description": "Dragon of the royal nursery",
+    "riders": "Bonded to Jaehaerys; no recorded rider",
+    "color": "#84916e",
+    "relativeScale": 0.21,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  },
+  {
+    "name": "The Last Dragon",
+    "description": "Small green dragon",
+    "riders": "No known rider",
+    "color": "#788452",
+    "relativeScale": 0.14,
+    "section": 2,
+    "parentage": "Unknown",
+    "modelPath": null
+  }
+]
